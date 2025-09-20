@@ -1,0 +1,2 @@
+wwwroot\index.html
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\RequestInspector\wwwroot\index.html

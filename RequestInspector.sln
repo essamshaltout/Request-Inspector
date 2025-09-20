@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RequestInspector", "RequestInspector.csproj", "{2733EBF3-AD6F-4EC7-8F4A-01008850D2F9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2733EBF3-AD6F-4EC7-8F4A-01008850D2F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2733EBF3-AD6F-4EC7-8F4A-01008850D2F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2733EBF3-AD6F-4EC7-8F4A-01008850D2F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2733EBF3-AD6F-4EC7-8F4A-01008850D2F9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D637D445-188C-44B5-B0C2-758C1A21A7D8}
+	EndGlobalSection
+EndGlobal

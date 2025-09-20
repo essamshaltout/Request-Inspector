@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Request Inspector</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            color: #2c3e50;
+        }
+
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        .example {
+            background: #f9f9f9;
+            border-left: 4px solid #2c3e50;
+            padding: 10px;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Request Inspector 🚀</h1>
+    <p>This service echoes back your request details in JSON format.</p>
+
+    <h2>How to Use</h2>
+    <ol>
+        <li>Send a request to <code>/inspect</code></li>
+        <li>Add your API key as a query parameter: <code>?apikey=12345</code></li>
+        <li>Optionally add <code>&debug=true</code> to always force <code>200 OK</code></li>
+    </ol>
+
+    <h2>Examples</h2>
+    <div class="example">
+        <strong>GET Request:</strong><br>
+        <code>GET /inspect?apikey=12345</code>
+    </div>
+
+    <div class="example">
+        <strong>POST Request with Body:</strong><br>
+        <code>POST /inspect?apikey=12345</code><br>
+        Body: <code>name=Essam&age=23</code>
+    </div>
+
+    <h2>What You Get Back</h2>
+    <p>A JSON response showing:</p>
+    <ul>
+        <li>HTTP method</li>
+        <li>Path</li>
+        <li>Headers</li>
+        <li>Query parameters</li>
+        <li>Request body</li>
+    </ul>
+</body>
+</html>
